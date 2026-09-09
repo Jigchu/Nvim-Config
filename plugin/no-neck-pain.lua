@@ -1,5 +1,4 @@
 local pathToScratchPad = vim.fn.stdpath("data") .. "/notes.md"
--- Only open the right buffer for tex/md files
 local pathToScratchPadRight = vim.fn.stdpath("data") .. "/notes_right.md"
 
 local function is_scratch_pad_buf(buf)

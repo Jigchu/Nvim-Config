@@ -1,4 +1,4 @@
-vim.pack.add({{ src = "https://github.com/neovim/nvim-lspconfig" }})
+vim.pack.add({ { src = "https://github.com/neovim/nvim-lspconfig" } })
 
 vim.lsp.config("clangd", {
   cmd = {
@@ -22,4 +22,4 @@ vim.lsp.config("ltex_plus", {
   },
 })
 
-vim.lsp.enable({ "lua_ls", "clangd", "basedpyright", "ltex_plus", "texlab" })
+vim.lsp.enable({ "lua_ls", "clangd", "basedpyright", "hls", "ltex_plus", "texlab" })
